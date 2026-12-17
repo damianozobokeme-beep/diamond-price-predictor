@@ -64,3 +64,9 @@ The app limits inputs to the ranges seen in training. It also warns when carat d
 - **Target:** the model is trained on `log(1 + price)` and its predictions are converted back to dollars automatically.
 - **Version pinning:** `scikit-learn` and `xgboost` are pinned to the versions used to save the model, because joblib files may not load across versions. If you change them, re-run the notebook to regenerate the model.
 - **Correlated inputs:** carat, x, y and z are highly correlated, so the feature-importance ranking spreads importance across them arbitrarily.
+- ## Acknowledgements
+
+Special thanks to Jaspreet Gill, our instructor at the 
+Southern Alberta Institute of Technology (SAIT),
+for providing guidance, technical feedback, and 
+support throughout the development of this project.
